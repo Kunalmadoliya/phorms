@@ -1,0 +1,10 @@
+{
+  "name": "@trpc/packages",
+  "scripts": {
+   
+  },
+  "devEngines": {
+    "packageManager": "pnpm@^11.9.0"
+  },
+  "type": "module"
+}
